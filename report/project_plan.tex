@@ -1,0 +1,439 @@
+% Project plan for the Romanian-Aromanian CPU MT shared task
+\pdfoutput=1
+% The bibliography is embedded below, so this single .tex file compiles on its own (Overleaf included).
+\begin{filecontents*}[overwrite]{custom.bib}
+@inproceedings{jerpelea-etal-2025-dialectal,
+  title     = {Dialectal and Low Resource Machine Translation for {A}romanian},
+  author    = {Jerpelea, Alexandru-Iulius and Radoi, Alina and Nisioi, Sergiu},
+  booktitle = {Proceedings of the 31st International Conference on Computational Linguistics},
+  month     = jan,
+  year      = {2025},
+  address   = {Abu Dhabi, UAE},
+  publisher = {Association for Computational Linguistics},
+  url       = {https://aclanthology.org/2025.coling-main.481/},
+  pages     = {7209--7228}
+}
+
+@article{nllb2022,
+  title   = {No Language Left Behind: Scaling Human-Centered Machine Translation},
+  author  = {{NLLB Team} and Costa-juss{\`a}, Marta R. and others},
+  journal = {arXiv preprint arXiv:2207.04672},
+  year    = {2022},
+  url     = {https://arxiv.org/abs/2207.04672}
+}
+
+@inproceedings{kim-rush-2016-sequence,
+  title     = {Sequence-Level Knowledge Distillation},
+  author    = {Kim, Yoon and Rush, Alexander M.},
+  booktitle = {Proceedings of the 2016 Conference on Empirical Methods in Natural Language Processing},
+  year      = {2016},
+  address   = {Austin, Texas},
+  publisher = {Association for Computational Linguistics},
+  url       = {https://aclanthology.org/D16-1139/},
+  pages     = {1317--1327}
+}
+
+@article{hinton2015distilling,
+  title   = {Distilling the Knowledge in a Neural Network},
+  author  = {Hinton, Geoffrey and Vinyals, Oriol and Dean, Jeff},
+  journal = {arXiv preprint arXiv:1503.02531},
+  year    = {2015},
+  url     = {https://arxiv.org/abs/1503.02531}
+}
+
+@inproceedings{kim-etal-2019-research,
+  title     = {From Research to Production and Back: Ludicrously Fast Neural Machine Translation},
+  author    = {Kim, Young Jin and Junczys-Dowmunt, Marcin and Hassan, Hany and Fikri Aji, Alham and Heafield, Kenneth and Grundkiewicz, Roman and Bogoychev, Nikolay},
+  booktitle = {Proceedings of the 3rd Workshop on Neural Generation and Translation},
+  year      = {2019},
+  address   = {Hong Kong},
+  publisher = {Association for Computational Linguistics},
+  url       = {https://aclanthology.org/D19-5632/},
+  pages     = {280--288}
+}
+
+@inproceedings{junczys-dowmunt-etal-2018-marian,
+  title     = {{M}arian: Fast Neural Machine Translation in {C}++},
+  author    = {Junczys-Dowmunt, Marcin and Grundkiewicz, Roman and Dwojak, Tomasz and Hoang, Hieu and Heafield, Kenneth and Neckermann, Tom and Seide, Frank and Germann, Ulrich and Fikri Aji, Alham and Bogoychev, Nikolay and Martins, Andr{\'e} F. T. and Birch, Alexandra},
+  booktitle = {Proceedings of ACL 2018, System Demonstrations},
+  year      = {2018},
+  address   = {Melbourne, Australia},
+  publisher = {Association for Computational Linguistics},
+  url       = {https://aclanthology.org/P18-4020/},
+  pages     = {116--121}
+}
+
+@inproceedings{sennrich-etal-2016-improving,
+  title     = {Improving Neural Machine Translation Models with Monolingual Data},
+  author    = {Sennrich, Rico and Haddow, Barry and Birch, Alexandra},
+  booktitle = {Proceedings of the 54th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)},
+  year      = {2016},
+  address   = {Berlin, Germany},
+  publisher = {Association for Computational Linguistics},
+  url       = {https://aclanthology.org/P16-1009/},
+  pages     = {86--96}
+}
+
+@inproceedings{kudo-richardson-2018-sentencepiece,
+  title     = {{S}entence{P}iece: A simple and language independent subword tokenizer and detokenizer for Neural Text Processing},
+  author    = {Kudo, Taku and Richardson, John},
+  booktitle = {Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing: System Demonstrations},
+  year      = {2018},
+  address   = {Brussels, Belgium},
+  publisher = {Association for Computational Linguistics},
+  url       = {https://aclanthology.org/D18-2012/},
+  pages     = {66--71}
+}
+
+@inproceedings{popovic-2017-chrf,
+  title     = {chr{F}++: words helping character n-grams},
+  author    = {Popovi{\'c}, Maja},
+  booktitle = {Proceedings of the Second Conference on Machine Translation},
+  year      = {2017},
+  address   = {Copenhagen, Denmark},
+  publisher = {Association for Computational Linguistics},
+  url       = {https://aclanthology.org/W17-4770/},
+  pages     = {612--618}
+}
+
+@inproceedings{post-2018-call,
+  title     = {A Call for Clarity in Reporting {BLEU} Scores},
+  author    = {Post, Matt},
+  booktitle = {Proceedings of the Third Conference on Machine Translation: Research Papers},
+  year      = {2018},
+  address   = {Brussels, Belgium},
+  publisher = {Association for Computational Linguistics},
+  url       = {https://aclanthology.org/W18-6319/},
+  pages     = {186--191}
+}
+
+@inproceedings{koehn-2004-statistical,
+  title     = {Statistical Significance Tests for Machine Translation Evaluation},
+  author    = {Koehn, Philipp},
+  booktitle = {Proceedings of the 2004 Conference on Empirical Methods in Natural Language Processing},
+  year      = {2004},
+  address   = {Barcelona, Spain},
+  publisher = {Association for Computational Linguistics},
+  url       = {https://aclanthology.org/W04-3250/},
+  pages     = {388--395}
+}
+
+@inproceedings{huh2024platonic,
+  title     = {The Platonic Representation Hypothesis},
+  author    = {Huh, Minyoung and Cheung, Brian and Wang, Tongzhou and Isola, Phillip},
+  booktitle = {Proceedings of the 41st International Conference on Machine Learning},
+  year      = {2024},
+  url       = {https://arxiv.org/abs/2405.07987}
+}
+
+@misc{hazy2026platoskey,
+  title        = {Plato's Key},
+  author       = {{Hazy Research}},
+  year         = {2026},
+  howpublished = {Blog post, Stanford University, 25 November 2026},
+  url          = {https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key}
+}
+
+@misc{olmicro2026,
+  title        = {Olmicro: small hybrid base language models with intermediate checkpoints},
+  author       = {{Allen Institute for AI}},
+  year         = {2026},
+  howpublished = {GitHub repository},
+  url          = {https://github.com/allenai/olmicro}
+}
+
+@inproceedings{yang2025gated,
+  title     = {Gated Delta Networks: Improving {M}amba2 with Delta Rule},
+  author    = {Yang, Songlin and Kautz, Jan and Hatamizadeh, Ali},
+  booktitle = {The Thirteenth International Conference on Learning Representations},
+  year      = {2025},
+  url       = {https://arxiv.org/abs/2412.06464}
+}
+
+@article{schonemann1966procrustes,
+  title   = {A generalized solution of the orthogonal {P}rocrustes problem},
+  author  = {Sch{\"o}nemann, Peter H.},
+  journal = {Psychometrika},
+  volume  = {31},
+  number  = {1},
+  pages   = {1--10},
+  year    = {1966}
+}
+
+@inproceedings{artetxe-etal-2018-robust,
+  title     = {A robust self-learning method for fully unsupervised cross-lingual mappings of word embeddings},
+  author    = {Artetxe, Mikel and Labaka, Gorka and Agirre, Eneko},
+  booktitle = {Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)},
+  year      = {2018},
+  address   = {Melbourne, Australia},
+  publisher = {Association for Computational Linguistics},
+  url       = {https://aclanthology.org/P18-1073/},
+  pages     = {789--798}
+}
+
+@inproceedings{kornblith2019similarity,
+  title     = {Similarity of Neural Network Representations Revisited},
+  author    = {Kornblith, Simon and Norouzi, Mohammad and Lee, Honglak and Hinton, Geoffrey},
+  booktitle = {Proceedings of the 36th International Conference on Machine Learning},
+  year      = {2019},
+  url       = {https://arxiv.org/abs/1905.00414}
+}
+
+@inproceedings{finkelstein2024mbr,
+  title     = {{MBR} and {QE} Finetuning: Training-time Distillation of the Best and Most Expensive Decoding Methods},
+  author    = {Finkelstein, Mara and Naskar, Subhajit and Mirzazadeh, Mehdi and Shah, Apurva and Freitag, Markus},
+  booktitle = {The Twelfth International Conference on Learning Representations},
+  year      = {2024},
+  url       = {https://arxiv.org/abs/2309.10966}
+}
+
+@article{yang2023llma,
+  title   = {Inference with Reference: Lossless Acceleration of Large Language Models},
+  author  = {Yang, Nan and Ge, Tao and Wang, Liang and Jiao, Binxing and Jiang, Daxin and Yang, Linjun and Majumder, Rangan and Wei, Furu},
+  journal = {arXiv preprint arXiv:2304.04487},
+  year    = {2023},
+  url     = {https://arxiv.org/abs/2304.04487}
+}
+
+@inproceedings{ushio-etal-2023-efficient,
+  title     = {Efficient Multilingual Language Model Compression through Vocabulary Trimming},
+  author    = {Ushio, Asahi and Zhou, Yi and Camacho-Collados, Jose},
+  booktitle = {Findings of the Association for Computational Linguistics: EMNLP 2023},
+  year      = {2023},
+  address   = {Singapore},
+  publisher = {Association for Computational Linguistics},
+  url       = {https://aclanthology.org/2023.findings-emnlp.981/},
+  pages     = {14725--14739}
+}
+
+@inproceedings{leviathan2023fast,
+  title     = {Fast Inference from Transformers via Speculative Decoding},
+  author    = {Leviathan, Yaniv and Kalman, Matan and Matias, Yossi},
+  booktitle = {Proceedings of the 40th International Conference on Machine Learning},
+  year      = {2023},
+  url       = {https://arxiv.org/abs/2211.17192}
+}
+
+@inproceedings{kasai2021deep,
+  title     = {Deep Encoder, Shallow Decoder: Reevaluating Non-autoregressive Machine Translation},
+  author    = {Kasai, Jungo and Pappas, Nikolaos and Peng, Hao and Cross, James and Smith, Noah A.},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2021},
+  url       = {https://arxiv.org/abs/2006.10369}
+}
+
+@inproceedings{gu2018nonautoregressive,
+  title     = {Non-Autoregressive Neural Machine Translation},
+  author    = {Gu, Jiatao and Bradbury, James and Xiong, Caiming and Li, Victor O. K. and Socher, Richard},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2018},
+  url       = {https://arxiv.org/abs/1711.02281}
+}
+
+@inproceedings{libovicky-helcl-2018-end,
+  title     = {End-to-End Non-Autoregressive Neural Machine Translation with Connectionist Temporal Classification},
+  author    = {Libovick{\'y}, Jind{\v{r}}ich and Helcl, Jind{\v{r}}ich},
+  booktitle = {Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing},
+  year      = {2018},
+  address   = {Brussels, Belgium},
+  publisher = {Association for Computational Linguistics},
+  url       = {https://aclanthology.org/D18-1336/},
+  pages     = {3016--3021}
+}
+
+@inproceedings{malmi-etal-2019-encode,
+  title     = {Encode, Tag, Realize: High-Precision Text Editing},
+  author    = {Malmi, Eric and Krause, Sebastian and Rothe, Sascha and Mirylenka, Daniil and Severyn, Aliaksei},
+  booktitle = {Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing},
+  year      = {2019},
+  address   = {Hong Kong, China},
+  publisher = {Association for Computational Linguistics},
+  url       = {https://aclanthology.org/D19-1510/},
+  pages     = {5054--5065}
+}
+
+@inproceedings{gu2019levenshtein,
+  title     = {Levenshtein Transformer},
+  author    = {Gu, Jiatao and Wang, Changhan and Zhao, Junbo},
+  booktitle = {Advances in Neural Information Processing Systems},
+  year      = {2019},
+  url       = {https://arxiv.org/abs/1905.11006}
+}
+
+@inproceedings{bansal2021revisiting,
+  title     = {Revisiting Model Stitching to Compare Neural Representations},
+  author    = {Bansal, Yamini and Nakkiran, Preetum and Barak, Boaz},
+  booktitle = {Advances in Neural Information Processing Systems},
+  year      = {2021},
+  url       = {https://arxiv.org/abs/2106.07682}
+}
+
+@inproceedings{xu2024initializing,
+  title     = {Initializing Models with Larger Ones},
+  author    = {Xu, Zhiqiu and Chen, Yanjie and Vishniakov, Kirill and Yin, Yida and Shen, Zhiqiang and Darrell, Trevor and Liu, Lingjie and Liu, Zhuang},
+  booktitle = {The Twelfth International Conference on Learning Representations},
+  year      = {2024},
+  url       = {https://arxiv.org/abs/2311.18823}
+}
+\end{filecontents*}
+\documentclass[11pt]{article}
+
+% Final version (no line numbers, authors visible). Use [review] for an anonymous draft.
+\usepackage{acl}
+
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{xurl}
+\usepackage{graphicx}
+
+\title{Copy, Edit, Verify: Exploiting Language Kinship for \\
+       CPU-Fast Romanian-Aromanian Machine Translation \\
+       \hfill \\
+       \small{Machine Translation Project Plan, 1st Semester of 2026/2027}}
+
+\author{Maria-Antonia Ungureanu \\ \small\texttt{maria-antonia.ungureanu@s.unibuc.ro} \\\AND
+        {\large\bf Stefan-Eduard Rotaru} \\ \small\texttt{stefan-eduard.rotaru@s.unibuc.ro}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Romanian and Aromanian are sister languages: a large part of every translation is a copy or a small, regular edit of the source. Standard neural MT ignores this and pays the full price of generating every token from a 256k-word vocabulary; the provided NLLB-600M baseline needs about 3.2--3.8 seconds per sentence on a Colab CPU. We plan to race five advanced systems that each exploit language kinship or model compression in a different way, and keep the one (or the cascade of them) that beats the baseline significantly on both chrF++ and CPU speed: (1) a \emph{compressed NLLB model} obtained by vocabulary trimming and decoder-layer removal of NLLB; (2) a tiny model trained on \emph{MBR-selected} NLLB translations, so that it can outperform NLLB's usual beam-search output, and \emph{initialised from NLLB's weights} through a Procrustes/PCA projection; (3) an \emph{edit-based non-autoregressive} translator that turns a Romanian sentence into Aromanian (and back) in one forward pass by predicting copy/replace/insert operations; (4) \emph{copy-speculative decoding}, which drafts output tokens directly from the aligned source sentence and verifies them in parallel, giving a speed-up with no change in output; and (5) a research track on Olmicro's intermediate checkpoints and on \emph{Platonic} representation alignment between small and large models. A confidence-based cascade combines the winners. All claims will be backed by paired significance tests and a fixed CPU timing protocol.
+\end{abstract}
+
+\section{Introduction}
+\label{section:intro}
+
+\paragraph{The problem.}
+Aromanian is an endangered Eastern Romance language with little parallel data: the shared task's corpus has about 77k Romanian-Aromanian sentence pairs. The reference system \citep{jerpelea-etal-2025-dialectal} is a fine-tuned 600M-parameter NLLB model \citep{nllb2022}. It translates well but needs 3.2--3.8 seconds per sentence on a Colab CPU. The shared task asks for a system that is both \emph{better} (chrF++, \citealp{popovic-2017-chrf}) and \emph{faster} on CPU, with significant improvements on a hidden test set.
+
+\paragraph{Our central observation.}
+Romanian and Aromanian share most of their vocabulary roots and grammar; differences are often regular sound and spelling correspondences, different function words and some lexical substitutions. A general-purpose multilingual model does not use this structure: it re-generates every output token left to right with a softmax over 256k subwords. We therefore ask: \emph{how much of the translation can be copied, edited or verified in parallel instead of generated token by token, and how small can the model that does the rest be?}
+
+\paragraph{Research questions.}
+\begin{itemize}
+  \item[\textbf{RQ1}] Can a small model trained on \emph{better-than-beam} NLLB outputs (MBR selection) beat NLLB itself on chrF++?
+  \item[\textbf{RQ2}] Can sister-language translation be cast as \emph{editing} the source, decoded in one non-autoregressive step, without a large quality loss?
+  \item[\textbf{RQ3}] How much speed-up does \emph{copy-speculative decoding} give for a closely related language pair, with exactly unchanged outputs?
+  \item[\textbf{RQ4}] Do small and large translation models converge to rotation-aligned representations, and can this be used to \emph{initialise} or \emph{train} small models cheaply \citep{huh2024platonic,hazy2026platoskey}?
+\end{itemize}
+
+\paragraph{Why these ideas are new for this task.}
+Each component is grounded in published work, but, to our knowledge, they have not been combined for a closely related, very low-resource pair under a hard CPU budget. Edit-based models have been used for monolingual rewriting \citep{malmi-etal-2019-encode,gu2019levenshtein}, copy-based speculation for LLMs with retrieved documents \citep{yang2023llma}, and MBR distillation for high-resource MT \citep{finkelstein2024mbr}. The Platonic alignment ideas have been tested on large decoder-only LLMs, not on a 600M encoder--decoder and a 15M model trained on its outputs.
+
+\paragraph{Previous work.}
+\citet{jerpelea-etal-2025-dialectal} released the corpus, an orthography converter, a sentence embedder and fine-tuned NLLB models (BLEU 17--32 depending on direction and genre), including a quantised CPU model. Sequence-level knowledge distillation \citep{kim-rush-2016-sequence,hinton2015distilling} trains a small model on the outputs of a larger one; efficient MT systems combine it with deep encoders, shallow decoders and 8-bit inference \citep{kim-etal-2019-research,kasai2021deep,junczys-dowmunt-etal-2018-marian}. MBR and QE fine-tuning \citep{finkelstein2024mbr} distill the gains of expensive decoding into a model that then decodes cheaply. Vocabulary trimming \citep{ushio-etal-2023-efficient} removes irrelevant tokens from multilingual models. Non-autoregressive MT \citep{gu2018nonautoregressive,libovicky-helcl-2018-end} predicts all tokens in parallel; edit-based models \citep{malmi-etal-2019-encode,gu2019levenshtein} predict operations on an input. Speculative decoding \citep{leviathan2023fast} drafts several tokens cheaply and verifies them with one forward pass of the main model; LLMA \citep{yang2023llma} drafts by copying spans from a reference text. \citet{huh2024platonic} argue that representations of different models converge; Plato's Key \citep{hazy2026platoskey} shows that a closed-form rotation and global scale let one LLM use another's hidden states. Model stitching \citep{bansal2021revisiting} and weight selection \citep{xu2024initializing} transfer or initialise networks across sizes. Olmicro \citep{olmicro2026} provides small hybrid Gated DeltaNet LMs \citep{yang2025gated} with 1{,}707 intermediate checkpoints.
+
+\paragraph{Planned contributions per member:}
+\begin{itemize}
+  \item \textbf{Maria-Antonia Ungureanu:} data cleaning, orthography normalisation and leak-free splits; the evaluation and CPU timing harness with significance tests; the edit-based non-autoregressive translator (System C); the Platonic alignment and Olmicro research track (System E).
+  \item \textbf{Stefan-Eduard Rotaru:} NLLB decoding and MBR data generation; the compressed NLLB model (System A); the tiny model initialised from NLLB's weights (System B); copy-speculative decoding (System D); the final cascade and reproducible Colab notebook.
+\end{itemize}
+
+\paragraph{What we want to learn.}
+ We want to learn how far a model can be pushed when data is scarce and compute is a CPU, which parts of decoding really cost time, and whether representation-convergence ideas are practically useful.
+
+\section{Approach}
+\label{section:approach}
+
+\paragraph{Repository and reproducibility.}
+Code, configs and the final notebook are in our public repository, \url{https://github.com/uantoniaa/copy-edit-verify-mt}; models will be on the Hugging Face Hub. The final notebook installs pinned dependencies, downloads our model(s) and exposes \texttt{translate(sentences, direction)} using only the CPU. All runs use fixed seeds and logged configs.
+
+\subsection{Shared foundation (weeks 1--2)}
+\begin{itemize}
+  \item \textbf{Data.} \url{aronlp/aromanian-romanian-MT-corpus-limited} ($\approx$77k pairs, CC BY-NC 4.0): deduplication, length-ratio and language-ID filtering, one consistent Aromanian spelling standard, normalised Romanian diacritics. The reported baseline scores were measured on \emph{training} sentences, so we hold out dev/test sets (split by source document if available) and report per-genre scores. Monolingual Romanian text and Aromanian Wikipedia are used for back-translation \citep{sennrich-etal-2016-improving}.
+  \item \textbf{Kinship analysis.} Character-level alignment of every pair to measure how much of each target is copied, edited or new. This number decides how much Systems C and D can gain, and is a small contribution on its own.
+  \item \textbf{MBR training data.} On GPU, sample $N{=}16$--32 candidates per source from the NLLB baseline (both directions, plus monolingual text) and keep the candidate with the highest expected chrF++ against the others (MBR); for training sources we also try selecting with the reference. This one-off dataset feeds Systems A--C.
+  \item \textbf{Evaluation harness.} chrF++ (primary) and BLEU with sacreBLEU \citep{post-2018-call}; paired approximate randomisation/bootstrap \citep{koehn-2004-statistical} with 10{,}000 trials, $p<0.05$; CPU latency on a fresh Colab runtime (warm-up, 5 repeated runs over 500 sentences, batch 1 and batched; ms/sentence, tokens/s, RAM, model size), with a paired permutation test on per-sentence times. The baseline is also converted to CTranslate2 int8, so we compare against an \emph{optimised} baseline, not only unoptimised PyTorch.
+\end{itemize}
+
+\begin{table*}[t]
+\centering
+\small
+\resizebox{\textwidth}{!}{\begin{tabular}{llllc}
+\toprule
+\textbf{System} & \textbf{Idea} & \textbf{Main lever} & \textbf{Main risk} & \textbf{RQ} \\
+\midrule
+A. Compressed NLLB & Vocab trimming + drop decoder layers + MBR fine-tuning & quality kept from NLLB & still $\sim$300M params & 1 \\
+B. Inherited small model & 15--60M model, NLLB-initialised, MBR-distilled & speed & may fall below NLLB & 1, 4 \\
+C. Edit-based NAR & Predict copy/replace/insert ops in one pass & extreme speed & lexical substitutions & 2 \\
+D. Copy-speculation & Draft from aligned source, verify in parallel & lossless speed-up & low acceptance rate & 3 \\
+E. Research track & Olmicro checkpoints; Platonic alignment/stitching & insight & negative results & 4 \\
+\midrule
+Final & Confidence cascade: C $\rightarrow$ B $\rightarrow$ A (each verified by D) & best of all & calibration & -- \\
+\bottomrule
+\end{tabular}}
+\caption{The five competing systems and how they combine.}
+\label{tab:systems}
+\end{table*}
+
+\subsection{System A: compressed NLLB model}
+Most of NLLB's 600M parameters sit in its 256k-token embedding and output matrices, most of which are never used for Romanian or Aromanian. We (1) \emph{trim the vocabulary} to the subwords that occur in our data \citep{ushio-etal-2023-efficient}, shrinking the softmax by more than 10$\times$; (2) \emph{remove decoder layers} (12 $\rightarrow$ 2--3), keeping the deep encoder, since the decoder runs once per output token and dominates latency \citep{kasai2021deep}; (3) recover quality by fine-tuning on the MBR dataset \citep{finkelstein2024mbr}; (4) export to CTranslate2 int8. This is our ``safe'' contender: it keeps NLLB's multilingual knowledge, which a from-scratch model lacks.
+
+\subsection{System B: tiny model with inherited weights}
+A bilingual transformer (6-layer encoder, 2--3-layer decoder, $d=256$--512, 8k--16k joint SentencePiece vocabulary, \citealp{kudo-richardson-2018-sentencepiece}) trained on MBR-selected NLLB outputs plus back-translation. Because MBR outputs are better than NLLB's beam-search outputs, the small model has a real chance to beat NLLB itself (RQ1).
+
+\emph{Advanced initialisation.} Instead of random weights, we initialise from NLLB. We compute a PCA basis $P$ ($1024 \times d$) of NLLB's residual stream and set each small-model matrix to $P^{\top} W P$ (the NLLB weight projected into the top-$d$ subspace), aligning the projected spaces layer to layer with an orthogonal Procrustes rotation \citep{schonemann1966procrustes}. This extends weight selection \citep{xu2024initializing} with the Plato's Key finding that a few hundred principal components keep most of a model's transferable information. We compare against random initialisation and plain weight selection.
+
+\subsection{System C: edit-based non-autoregressive translator}
+Using the character alignments from the kinship analysis, we convert each pair into a sequence of word-level edit tags over the source: \texttt{KEEP}, \texttt{DELETE}, \texttt{REPLACE(x)}, \texttt{APPEND(x)}, where $x$ comes from a small vocabulary of frequent target words/subwords and frequent spelling rewrites (e.g.\ suffix changes). A small encoder-only model predicts all tags at once \citep{malmi-etal-2019-encode}, so a sentence is translated in \emph{one forward pass}, independent of its length. Word reordering and hard lexical substitutions are the weak spot; we handle them by (a) a CTC-based non-autoregressive decoder as a variant \citep{libovicky-helcl-2018-end}, trained on distilled targets \citep{gu2018nonautoregressive}, and (b) falling back to System B/A when the tagger's confidence is low (the cascade). The tagger can also run in the opposite direction with its own tag vocabulary.
+
+\subsection{System D: copy-speculative decoding}
+Speculative decoding \citep{leviathan2023fast} drafts $k$ tokens cheaply and checks them with a single forward pass of the main model; accepted tokens are exactly what greedy decoding would have produced. For sister languages, the cheapest draft is the \emph{source itself}: after each accepted token, we find the aligned position in the source and propose the next source span (after cheap spelling rewrites from System C) as the draft, following LLMA \citep{yang2023llma}. Drafts can also come from System C's full output. We implement the verification loop for encoder--decoder models on CPU and measure the acceptance rate and the speed-up of Systems A and B, which should come with \emph{no change in quality}.
+
+\subsection{System E: Olmicro and Platonic alignment (research track)}
+\begin{enumerate}
+  \item \textbf{Checkpoints.} Fine-tune \texttt{olmicro-275m-base} \citep{olmicro2026} as a decoder-only translator from about five checkpoints along pre-training, and plot chrF++ against pre-training steps: \emph{how much general pre-training does a small model need before it helps low-resource MT?} We first measure tokenizer fertility on both languages and check whether its GPU-oriented kernels have a usable CPU path.
+  \item \textbf{Alignment measurement.} Fit the Plato's Key map (rotation $R=UV^{\top}$ from the SVD of the cross-covariance of centred states, plus a global scale, \citealp{hazy2026platoskey}) between NLLB, System B and Olmicro hidden states on held-out sentences, after PCA to a common width. Report held-out retrieval accuracy and linear CKA \citep{kornblith2019similarity} layer by layer and across training checkpoints, and check whether alignment predicts chrF++.
+  \item \textbf{Using the alignment.} (a) A closed-form distillation loss: match the small model's hidden states to rotated NLLB states, re-fitting the rotation every $k$ steps instead of learning a projector. (b) \emph{Cross-model stitching} \citep{bansal2021revisiting}: plug the small model's encoder into the compressed NLLB decoder through the fitted rotation and test whether it translates without further training. A working stitch would be a strong, publishable result; a failure is still informative.
+\end{enumerate}
+
+\subsection{Final system: confidence cascade}
+Most sentences are short and regular; few are hard. The final notebook runs the fastest system first and escalates only when needed: System C $\rightarrow$ System B $\rightarrow$ System A, each autoregressive step accelerated by System D. The escalation signal is the model's own confidence (mean token log-probability or tag confidence), calibrated on the dev set to maximise chrF++ under a latency budget. We report the full speed--quality curve, not a single point.
+
+\subsection{Selection process and timeline}
+We work as a funnel with explicit decision gates, so that weak ideas are dropped early (Table~\ref{tab:timeline}). At each gate a system continues only if it is on track to beat the optimised baseline on speed and is within reach on chrF++ on the dev set. Training uses free/academic GPUs (Colab, Kaggle); MBR data generation is the largest cost (a few GPU-days at most, reducible with fewer candidates), and each small model should train in under a day on one T4-class GPU. Times will be logged and reported.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{p{0.24\linewidth}p{0.66\linewidth}}
+\toprule
+\textbf{When} & \textbf{Milestone} \\
+\midrule
+Dec 18 & Project plan submitted. \\
+Dec 19 -- Jan 4 & Data, splits, harness, kinship analysis; baseline re-measured; MBR data generation; first System A and C prototypes. \\
+Jan 5 -- Jan 18 & Systems A, B, C trained; System D on A/B; Olmicro fertility and checkpoint runs. \textbf{Gate 1:} drop weak systems. \\
+Jan 19 -- Feb 1 & Weight inheritance and alignment experiments; cascade calibration; significance tests; final system frozen. \textbf{Gate 2.} \\
+Test release & Run on hidden test set; report; slides. \\
+Exam session & Presentation. \\
+\bottomrule
+\end{tabular}
+\caption{Planned schedule with decision gates (adjusted to official dates once announced).}
+\label{tab:timeline}
+\end{table}
+
+\section{Limitations}
+\label{section:limitations}
+\begin{itemize}
+  \item \textbf{Ambition vs.\ team size.} Five systems is a lot for two people. The funnel and decision gates are how we control this: Systems A and B are the core deliverable, C and D are high-upside extensions, E is research.
+  \item \textbf{Edit-based models assume monotonic, similar sentences.} Free translations, reordering and idioms break the edit assumption; the cascade's fallback is essential, and System C alone may lose chrF++ on such sentences.
+  \item \textbf{MBR with chrF++ may overfit the metric.} Selecting outputs by chrF++ can favour metric-friendly but less fluent translations, which matters if the shared task's evaluation switches to BERTScore or LLM-as-judge.
+  \item \textbf{Speculation helps only with high acceptance.} If the verifying model's outputs differ from the source more than expected, copy drafts will be rejected and the gain will be small.
+  \item \textbf{Alignment results may not transfer.} Plato's Key was shown for decoder-only LLMs of 1.5B--27B and for factual recall; small MT encoders may not share a rotation-aligned geometry.
+  \item \textbf{Unknown test domain and spelling standard; non-commercial data licence (CC BY-NC 4.0).}
+\end{itemize}
+
+\section{Conclusions and Future Work}
+\label{section:conclusions}
+This is a plan, so our conclusions are expected outcomes. We expect System A to be the safest way to keep NLLB's quality at a fraction of its cost, System B with MBR data and inherited weights to be our best chance to beat the baseline on both metrics, and Systems C and D to show how much of sister-language translation can be copied or edited instead of generated. Whatever our final ranking in the shared task, the kinship analysis, the speed--quality curves and the alignment experiments should be useful contributions. In the future we would like to add English as a third language, extend the edit-based approach to other Romance dialect pairs, and build a COMET-style metric for Aromanian. We will update this section honestly with what worked and what did not.
+
+\clearpage
+\bibliography{custom}
+
+\end{document}
